@@ -5,6 +5,7 @@
   <p>
     <strong>GitHub:</strong> <a href="https://github.com/djextra83gmailcom-lgtm">djextra83gmailcom-lgtm</a><br>
     <strong>Discord:</strong> djxaugustin<br>
+    <strong>YouTube:</strong> <a href="https://www.youtube.com/@Djextra83">@Djextra83</a><br>
     <strong>Planned:</strong> Phone-setup
   </p>
 
