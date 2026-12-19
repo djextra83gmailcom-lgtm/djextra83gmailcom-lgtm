@@ -4,6 +4,7 @@
 
   <p>
     <strong>OS setups:</strong> <a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">djextra83gmailcom-lgtm/Best-Setup-Ever</a><br>
+    <strong>Phone setup:</strong> Phone-setup (planned)<br>
     <strong>Discord:</strong> djxaugustin<br>
     <strong>GitHub:</strong> <a href="https://github.com/djextra83gmailcom-lgtm">github.com/djextra83gmailcom-lgtm</a>
   </p>
@@ -14,11 +15,5 @@
     Shizuku<br>
     Termux<br>
     Omalauncher
-  </p>
-
-  <h2>Extras</h2>
-  <p>
-    os/ — per-OS notes and configs<br>
-    scripts/ — setup helpers
   </p>
 </div>
