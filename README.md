@@ -3,11 +3,12 @@
   <p>OS setups, device configs, and scripts.</p>
 
   <p>
+    <strong>GitHub:</strong> <a href="https://github.com/djextra83gmailcom-lgtm">djextra83gmailcom-lgtm</a><br>
     <strong>Discord:</strong> djxaugustin<br>
-    <strong>GitHub:</strong> <a href="https://github.com/djextra83gmailcom-lgtm">github.com/djextra83gmailcom-lgtm</a>
+    <strong>Planned:</strong> Phone-setup
   </p>
 
-<h2>Repositories</h2>
+  <h2>Repositories</h2>
   <!-- REPOS:START -->
 <p>
   <a href="https://github.com/djextra83gmailcom-lgtm/Personal-Repo">Personal-Repo</a><br>
@@ -18,11 +19,6 @@
 
   <h2>Phone Apps</h2>
   <p>
-    LocalSend<br>
-    Shizuku<br>
-    Termux<br>
-    Omalauncher<br>
-    Canta
-    
+    LocalSend · Shizuku · Termux · Omalauncher · Canta
   </p>
 </div>
