@@ -21,9 +21,8 @@
     LocalSend<br>
     Shizuku<br>
     Termux<br>
-    Omalauncher
+    Omalauncher<br>
     Canta
-    Rish(Shizuku)
     
   </p>
 </div>
