@@ -16,11 +16,14 @@
 </p>
   <!-- REPOS:END -->
 
-  <h2>Phone</h2>
+  <h2>Phone Apps</h2>
   <p>
     LocalSend<br>
     Shizuku<br>
     Termux<br>
     Omalauncher
+    Canta
+    Rish(Shizuku)
+    
   </p>
 </div>
