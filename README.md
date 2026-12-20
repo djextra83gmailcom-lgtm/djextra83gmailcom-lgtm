@@ -12,7 +12,6 @@
   <h2>Repositories</h2>
   <!-- REPOS:START -->
 <p>
-  <a href="https://github.com/djextra83gmailcom-lgtm/Personal-Repo">Personal-Repo</a><br>
   <a href="https://github.com/djextra83gmailcom-lgtm/CozyWallapapers">CozyWallapapers</a> — My own wallpaper pack.<br>
   <a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">Best-Setup-Ever</a> — My dotfiles<br>
 </p>
