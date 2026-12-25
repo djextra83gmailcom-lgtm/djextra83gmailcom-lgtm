@@ -1,6 +1,6 @@
 # Djextra83
 
-OS setups, device configs, and scripts.
+OS setups, and scripts.
 
 - **GitHub:** [djextra83gmailcom-lgtm](https://github.com/djextra83gmailcom-lgtm)
 - **Discord:** `djxaugustin`
