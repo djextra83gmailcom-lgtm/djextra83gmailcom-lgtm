@@ -9,10 +9,12 @@ OS setups, and scripts.
 ## Repositories
 
 <!-- REPOS:START -->
-- [Phone-setup](https://github.com/djextra83gmailcom-lgtm/Phone-setup) — Phone Setup.
-- [CozyWallapapers](https://github.com/djextra83gmailcom-lgtm/CozyWallapapers) — Custom wallpaper pack.
-- [Best-Setup-Ever](https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever) — Dotfiles, configs, and scripts.
-<!-- REPOS:END -->
+<p>
+  <a href="https://github.com/djextra83gmailcom-lgtm/Phone-setup">Phone-setup</a><br>
+  <a href="https://github.com/djextra83gmailcom-lgtm/CozyWallapapers">CozyWallapapers</a> — My own wallpaper pack.<br>
+  <a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">Best-Setup-Ever</a> — My dotfiles<br>
+</p>
+  <!-- REPOS:END -->
 
 ## Phone Apps
 
