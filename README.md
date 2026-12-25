@@ -12,7 +12,7 @@
   <h2>Repositories</h2>
   <!-- REPOS:START -->
   <ul>
-    <li><a href="https://github.com/djextra83gmailcom-lgtm/Phone-setup">Phone-setup</a> — Android &amp; My Phone setup.</li>
+    <li><a href="https://github.com/djextra83gmailcom-lgtm/Phone-setup">Phone-setup</a> — Android &amp; Termux/XFCE app lists and device setup notes.</li>
     <li><a href="https://github.com/djextra83gmailcom-lgtm/CozyWallapapers">CozyWallapapers</a> — Custom wallpaper pack.</li>
     <li><a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">Best-Setup-Ever</a> — Dotfiles, configs, and scripts.</li>
   </ul>
@@ -22,7 +22,4 @@
   <p>
     LocalSend · Shizuku · Termux · One4Home · Canta
   </p>
-
-  <h2>License</h2>
-  <p>MIT</p>
 </div>
