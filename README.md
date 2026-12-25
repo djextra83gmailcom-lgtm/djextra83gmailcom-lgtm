@@ -6,20 +6,23 @@
     <strong>GitHub:</strong> <a href="https://github.com/djextra83gmailcom-lgtm">djextra83gmailcom-lgtm</a><br>
     <strong>Discord:</strong> djxaugustin<br>
     <strong>YouTube:</strong> <a href="https://www.youtube.com/@Djextra83">@Djextra83</a><br>
-    <strong>Planned:</strong> Phone-setup
+    <strong>Status:</strong> Actively ricing <code>Phone-setup</code>
   </p>
 
   <h2>Repositories</h2>
   <!-- REPOS:START -->
-<p>
-  <a href="https://github.com/djextra83gmailcom-lgtm/Phone-setup">Phone-setup</a><br>
-  <a href="https://github.com/djextra83gmailcom-lgtm/CozyWallapapers">CozyWallapapers</a> — My own wallpaper pack.<br>
-  <a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">Best-Setup-Ever</a> — My dotfiles<br>
-</p>
+  <ul>
+    <li><a href="https://github.com/djextra83gmailcom-lgtm/Phone-setup">Phone-setup</a> — Android &amp; Termux/XFCE app lists and device setup notes.</li>
+    <li><a href="https://github.com/djextra83gmailcom-lgtm/CozyWallapapers">CozyWallapapers</a> — Custom wallpaper pack.</li>
+    <li><a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">Best-Setup-Ever</a> — Dotfiles, configs, and scripts.</li>
+  </ul>
   <!-- REPOS:END -->
 
   <h2>Phone Apps</h2>
   <p>
-    LocalSend · Shizuku · Termux · Omalauncher · Canta
+    LocalSend · Shizuku · Termux · One4Home · Canta
   </p>
+
+  <h2>License</h2>
+  <p>MIT</p>
 </div>
