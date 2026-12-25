@@ -1,25 +1,19 @@
-<div align="left">
-  <h1>Djextra83</h1>
-  <p>OS setups, device configs, and scripts.</p>
+# Djextra83
 
-  <p>
-    <strong>GitHub:</strong> <a href="https://github.com/djextra83gmailcom-lgtm">djextra83gmailcom-lgtm</a><br>
-    <strong>Discord:</strong> djxaugustin<br>
-    <strong>YouTube:</strong> <a href="https://www.youtube.com/@Djextra83">@Djextra83</a><br>
-    <strong>Status:</strong> Actively ricing <code>Phone-setup</code>
-  </p>
+OS setups, device configs, and scripts.
 
-  <h2>Repositories</h2>
-  <!-- REPOS:START -->
-  <ul>
-    <li><a href="https://github.com/djextra83gmailcom-lgtm/Phone-setup">Phone-setup</a> — Phone Setup.</li>
-    <li><a href="https://github.com/djextra83gmailcom-lgtm/CozyWallapapers">CozyWallapapers</a> — Custom wallpaper pack.</li>
-    <li><a href="https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever">Best-Setup-Ever</a> — Dotfiles, configs, and scripts.</li>
-  </ul>
-  <!-- REPOS:END -->
+- **GitHub:** [djextra83gmailcom-lgtm](https://github.com/djextra83gmailcom-lgtm)
+- **Discord:** `djxaugustin`
+- **Status:** Actively ricing `Phone-setup`
 
-  <h2>Phone Apps</h2>
-  <p>
-    LocalSend · Shizuku · Termux · One4Home · Canta
-  </p>
-</div>
+## Repositories
+
+<!-- REPOS:START -->
+- [Phone-setup](https://github.com/djextra83gmailcom-lgtm/Phone-setup) — Phone Setup.
+- [CozyWallapapers](https://github.com/djextra83gmailcom-lgtm/CozyWallapapers) — Custom wallpaper pack.
+- [Best-Setup-Ever](https://github.com/djextra83gmailcom-lgtm/Best-Setup-Ever) — Dotfiles, configs, and scripts.
+<!-- REPOS:END -->
+
+## Phone Apps
+
+LocalSend · Shizuku · Termux · One4Home · Canta
